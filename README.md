@@ -41,11 +41,11 @@ LLM 에이전트와 RAG로 산업 현장의 문제를 풀고 있는 개발자입
 **[chanhi.github.io](https://chanhi.github.io)**: Develop · Research · CS · 회고 · 자격증
 
 <!-- BLOG-POST-LIST:START -->
-- [security-audit 스킬 — Cloudflare의 보안 점검 에이전트 스킬 사용법](https://chanhi.github.io/research/security-audit-skill/)
-- [Hermes Agent — 쓰면서 스스로 배우는 오픈소스 개인 AI 에이전트](https://chanhi.github.io/research/hermes-agent/)
-- [ARM64 어셈블리로 퀵정렬 구현](https://chanhi.github.io/cs/arm64-assembly-quicksort/)
-- [Python TCP 소켓 프로그래밍](https://chanhi.github.io/cs/python-tcp-socket-programming/)
-- [SIC 2-pass 어셈블러 구현기](https://chanhi.github.io/cs/sic-two-pass-assembler/)
+- [Claude Code 팀의 코드 리뷰 방식 — 사람의 시간을 아끼고 싸게 되돌리기](https://chanhi.github.io/research/claude-code-team-code-review/)
+- [agent-browser — 접근성 트리 스냅샷으로 조작하는 AI 에이전트용 브라우저 CLI](https://chanhi.github.io/research/agent-browser/)
+- [Chrome DevTools MCP — 코딩 에이전트가 실제 Chrome을 띄워 확인하고 진단하게 하기](https://chanhi.github.io/research/chrome-devtools-mcp/)
+- [Claude Code 팀의 검증 방식 — 에이전트가 증거로 자기 작업을 검증하게 하기](https://chanhi.github.io/research/claude-code-team-verification/)
+- [Claude Docs 출시를 위한 카오스 루프 — 20억 요청에 서버 오류 60건](https://chanhi.github.io/research/claude-docs-chaos-loop/)
 <!-- BLOG-POST-LIST:END -->
 
 <details>
