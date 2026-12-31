@@ -41,11 +41,11 @@ LLM 에이전트와 RAG로 산업 현장의 문제를 풀고 있는 개발자입
 **[chanhi.github.io](https://chanhi.github.io)**: Develop · Research · CS · 회고 · 자격증
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Code 팀의 코드 리뷰 방식 — 사람의 시간을 아끼고 싸게 되돌리기](https://chanhi.github.io/research/claude-code-team-code-review/)
-- [agent-browser — 접근성 트리 스냅샷으로 조작하는 AI 에이전트용 브라우저 CLI](https://chanhi.github.io/research/agent-browser/)
-- [Chrome DevTools MCP — 코딩 에이전트가 실제 Chrome을 띄워 확인하고 진단하게 하기](https://chanhi.github.io/research/chrome-devtools-mcp/)
-- [Claude Code 팀의 검증 방식 — 에이전트가 증거로 자기 작업을 검증하게 하기](https://chanhi.github.io/research/claude-code-team-verification/)
-- [Claude Docs 출시를 위한 카오스 루프 — 20억 요청에 서버 오류 60건](https://chanhi.github.io/research/claude-docs-chaos-loop/)
+- [2026 회고](https://chanhi.github.io/retrospect/2026-retrospect/)
+- [방어자가 지금 바로 할 보안 조치 6가지 — AI 전환기에는 기본기부터](https://chanhi.github.io/research/six-security-actions-for-defenders/)
+- [방어자가 지금 시작해야 할 보안 프로젝트 7가지 — 첫 단계와 추적 지표](https://chanhi.github.io/research/seven-security-projects-for-defenders/)
+- [프롬프트 인젝션 — 완전히 막을 수 없다면 속아도 안전하게 설계하기](https://chanhi.github.io/research/prompt-injection/)
+- [LLM API 게이트웨이 — 사용자별 키·사용량·라우팅을 한곳에서 (LiteLLM 등 8종 비교)](https://chanhi.github.io/research/llm-api-gateway/)
 <!-- BLOG-POST-LIST:END -->
 
 <details>
